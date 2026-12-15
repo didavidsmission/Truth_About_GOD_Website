@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f4ed">
+  <meta name="description" content="Bible-centred stories that share the good news of Jesus Christ, from creation to restoration.">
+  <title>A Journey Through God's Word</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" id="brandHome" aria-label="Stories of Grace home">
+      <span class="brand-mark">✦</span>
+      <span><strong>TRUE WORD OF GOD</strong><small>THE GOOD NEWS OF JESUS CHRIST</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open stories menu" aria-expanded="false">☰ <span>Stories</span></button>
+    <a class="top-cta" href="#story-area" id="exploreTop">Explore the facts <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="welcome" id="welcome">
+      <div class="welcome-inner">
+        <p class="eyebrow"><span></span> A JOURNEY THROUGH GOD'S WORD <span></span></p>
+        <h1>Truth about <br> <em>Christianity.</em></h1>
+        <p class="welcome-copy">Discover the beautiful unfailing God's love — His creation, our need, Christ's redeeming work, and the hope of restoration.</p>
+        <button class="primary-btn" id="beginBtn">Begin the journey <span>↓</span></button>
+        <div class="welcome-note"><span>✧</span> Read. Reflect. Discover the hope found in Christ.</div>
+      </div>
+      <div class="welcome-art" aria-hidden="true">
+        <div class="sun"></div><div class="art-ring ring-one"></div><div class="art-ring ring-two"></div>
+        <div class="hill hill-back"></div><div class="hill hill-front"></div>
+        <div class="art-cross">†</div>
+        <div class="art-caption">FROM THE BEGINNING<br>TO ETERNITY</div>
+      </div>
+    </section>
+
+    <section class="journey-strip" aria-label="The gospel journey">
+      <div class="journey-heading"><span>AMAZING TRUTH</span><h2>Key five moments.</h2></div>
+      <div class="journey-steps" id="journeySteps">
+        <span>01 <b>Creation</b></span><i>→</i><span>02 <b>The Fall</b></span><i>→</i><span>03 <b>Our Need</b></span><i>→</i><span>04 <b>The Cross</b></span><i>→</i><span>05 <b>Restoration</b></span>
+      </div>
+    </section>
+
+    <section class="library" id="story-area">
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-top">
+          <span class="sidebar-label">THE FACTS LIBRARY</span>
+          <h2>Explore facts</h2>
+          <p>Choose a fact and follow its message.</p>
+        </div>
+        <nav id="storyNav" aria-label="Stories">
+          <!-- Story links are generated from stories.js -->
+        </nav>
+        <div class="sidebar-quote">
+          <span>“</span>
+          <p>Thy word is a lamp unto my feet, and a light unto my path.</p>
+          <small>PSALM 119:105 · KJV</small>
+        </div>
+      </aside>
+
+      <article class="story-content" id="storyContent" aria-live="polite">
+        <div class="loading">Preparing the story…</div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div>
+        <div class="footer-brand"><span>✦</span> STORIES OF GRACE</div>
+        <p>Sharing the timeless message of God's love and the hope we have in Jesus Christ.</p>
+      </div>
+      <div class="footer-contact">
+        <span class="sidebar-label">GET IN TOUCH</span>
+        <strong>Dilip Davidson</strong>
+        <a href="mailto:didavidsmission@gmailcom">didavidsmission@gmailcom</a>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> Stories of Grace</span><span>YOU ARE LOVED · YOU ARE INVITED · THERE IS HOPE IN CHRIST</span></div>
+  </footer>
+
+  <script src="stories.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
