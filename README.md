@@ -1,4 +1,4 @@
-# Stories of Grace — Gospel Story Website
+# Truth about GOD Website
 
 A responsive, static website built with HTML, CSS and JavaScript. It is designed to be easy to publish on Vercel and easy to expand with more stories.
 
@@ -10,7 +10,7 @@ A responsive, static website built with HTML, CSS and JavaScript. It is designed
 
 ## Preview on your computer
 1. Extract this ZIP file.
-2. Open the extracted `gospel-stories-website` folder in VS Code.
+2. Open the extracted `Truth_About_GOD_Website` folder in VS Code.
 3. In VS Code, open `index.html`.
 4. If you have the Live Server extension, right-click `index.html` and choose **Open with Live Server**. Otherwise, you can double-click `index.html` to open it in a browser.
 
@@ -19,10 +19,10 @@ Open `stories.js` and add another object inside the `GOSPEL_STORIES` array. Give
 
 ## Publish on Vercel
 1. Create/sign in to GitHub at https://github.com/.
-2. Create a new repository, for example `stories-of-grace`.
+2. Create a new repository, for example `Truth_About_GOD_Website`.
 3. Upload the four website files (`index.html`, `styles.css`, `stories.js`, `app.js`) to the repository. You may also upload this README.
 4. Create/sign in to Vercel at https://vercel.com/ using GitHub.
-5. Choose **Add New → Project**, import `stories-of-grace`, and deploy.
+5. Choose **Add New → Project**, import `Truth_About_GOD_Website`, and deploy.
 6. Vercel will provide a public URL ending in `.vercel.app`.
 
 This is a static website. In Vercel, the framework preset can be **Other**; no build command or output directory is required.
